@@ -7,7 +7,6 @@ A wind turbine is a renewable energy system that converts wind energy into elect
 The turbine uses wind energy to rotate its blades. The rotating shaft drives a DC motor used as a generator. The generated electricity is regulated and stored in a battery through a suitable charging circuit.
 
 This project demonstrates renewable energy generation, mechanical energy conversion and electrical energy storage.
-WhatsApp Image 2026-11-26 at 10.21.41 AM.jpeg
 
 ## 2. OBJECTIVES
 
